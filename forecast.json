@@ -1,11 +1,5 @@
 [
   {
-    "heading": "Today",
-    "text": "Morning rain, ending south with breaks of afternoon sun. Showers decreasing north.",
-    "temperature": "Mid 40s to mid 50s",
-    "icon_url": "https://fairbanksmuseum.org/wp-content/uploads/2023/03/moderate_rain.png"
-  },
-  {
     "heading": "Monday Night",
     "text": "A local rain or snow shower north. Partial clearing south. Blustery, colder.",
     "temperature": "20s",
@@ -22,5 +16,11 @@
     "text": "Partly sunny, then more afternoon sun.",
     "temperature": "upper 30s and 40s",
     "icon_url": "https://fairbanksmuseum.org/wp-content/uploads/2023/03/partly_sunny.png"
+  },
+  {
+    "heading": "Thursday",
+    "text": "Morning sun then increasing clouds.",
+    "temperature": "Upper 40s to mid 50s",
+    "icon_url": "https://fairbanksmuseum.org/wp-content/uploads/2023/03/moderate_rain.png"
   }
 ]
