@@ -1,14 +1,14 @@
 [
   {
-    "heading": "This Afternoon",
-    "text": "Partly to mostly sunny, except clouds gradually decreasing in the northern mountains. Near steady temperatures, mainly in the mid to upper 30s, with some lower 30s far north, and around 40 in southeastern valleys, and in the Hudson Valley. Northwest winds 5 to 10 mph, gusting to 15 mph."
-  },
-  {
-    "heading": "Tonight",
-    "text": "Clear to partly cloudy. Lows from the upper teens to mid 20s, mid to upper teens in northern cold hollows. Winds becoming light and variable."
+    "heading": "Tuesday Night",
+    "text": "Clear to partly cloudy. Lows from the upper teens to mid 20s, mid to upper teens northeast. Winds becoming light and variable."
   },
   {
     "heading": "Wednesday",
     "text": "Sun filtering through decreasing high clouds, except high clouds remaining variable near the international border. Highs in the low to mid 40s, except mid 30s to around 40 northeast. Light winds in areas east of the Greens, becoming south 5 to 10 mph from the Green Mountains westward."
+  },
+  {
+    "heading": "Wednesday Night",
+    "text": "Variable clouds. Lows in the mid to upper 20s, except low to mid 20s northeast, and upper 20s to lower 30s in the Champlain and St. Lawrence valleys. South winds 10 to 15 mph from the Green Mountains westward, light to the east."
   }
 ]
