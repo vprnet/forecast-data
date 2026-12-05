@@ -1,14 +1,14 @@
 [
   {
-    "heading": "Tonight",
-    "text": "Becoming cloudy. Rain, or a wintry mix at higher elevations and northeast, developing southwest to northeast overnight. Lows in the 30s, a few spots near 40 in the south and west of the Greens. Wind turning to the south 10 to 15 mph, gusting 25 to 35 mph."
-  },
-  {
-    "heading": "Saturday",
+    "heading": "Today",
     "text": "Early rain showers tapering off. Warm. Highs in the 40s to near 50 north, in the 50s to near 60 south. South wind at 5 to 10 mph, gusting to 25 mph and shifting to the northwest through the afternoon."
   },
   {
-    "heading": "Saturday Night",
+    "heading": "Tonight",
     "text": "Mostly cloudy late, with more clearing developing. Cool. Lows in the 20s north increasing to near 30 south. Northwest wind 10 to 15 mph, gusting 25 to 30 mph in the evening, then diminishing to light and variable overnight."
+  },
+  {
+    "heading": "Sunday",
+    "text": "A mix of sun and clouds. Highs near 40 north, in the low to mid-40s elsewhere. Wind becoming south to southeast at 10 to 15 mph."
   }
 ]
