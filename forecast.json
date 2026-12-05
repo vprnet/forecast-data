@@ -1,15 +1,15 @@
 [
   {
-    "heading": "Tonight",
-    "text": "Becoming cloudy. Rain spreading west to east, mixing with snow over the mountains. Gusty.",
-    "temperature": "30s",
-    "icon_url": "https://fairbanksmuseum.org/wp-content/uploads/2023/03/light_rain_night.png"
-  },
-  {
-    "heading": "Saturday",
+    "heading": "Today",
     "text": "Clouds, a few showers, a hint of sun south. Gusty.",
     "temperature": "50s south, mid 40s to around 50 north",
     "icon_url": "https://fairbanksmuseum.org/wp-content/uploads/2023/03/showers.png"
+  },
+  {
+    "heading": "Tonight",
+    "text": "Skies clearing. Gusty winds dying down.",
+    "temperature": "20s to near 30",
+    "icon_url": "https://fairbanksmuseum.org/wp-content/uploads/2023/03/partly_cloudy_night.png"
   },
   {
     "heading": "Sunday",
