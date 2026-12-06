@@ -1,14 +1,14 @@
 [
   {
-    "heading": "Sunday",
-    "text": "A mix of sun and thin clouds. Highs in the upper 30s and low 40s, mid 40s west of the Greens. Wind southeast at 5 to 10, near 15mph around Burlington."
-  },
-  {
     "heading": "Sunday Night",
-    "text": "Partial clearing early then rain moving in from the west around midnight, with some freezing rain over the higher hills west. Lows in the 30s, a few upper 20s in the northeast. Southeast wind increasing near 15 mph, wind gusting 30 to 40 mph, strongest gusts north and over Lake Champlain."
+    "text": "Partial clearing early then rain moving in from the west around midnight, with some freezing rain over the higher hills west. Lows in the 30s, a few upper 20s in the northeast. Southeast wind increasing near 15 mph, wind gusting 30 to 40 mph, strongest gusts in the St. Lawrence and over Lake Champlain."
   },
   {
     "heading": "Monday",
     "text": "Widespread rain through the morning, then spotty shower through the afternoon, becoming a wintry mix north after dark. Highs in the 50s north to south, increasing into the low 60s as you head south. South wind turning west at 15 to 20 mph, wind gusting over 30, stronger gusts expected over the Lower Greens."
+  },
+  {
+    "heading": "Monday Night",
+    "text": "A few lingering snow showers northwest tapering off. Some clearing developing in the south. Lows in the 20s, teens in the mountains west. Westwinds 10 to 15, gusts subsiding to around 20 mph."
   }
 ]
