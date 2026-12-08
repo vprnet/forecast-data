@@ -1,19 +1,13 @@
 [
   {
-    "heading": "This Afternoon",
-    "text": "Partly to mostly cloudy.",
-    "temperature": "Upper 30s to lower 40s, some mid 30s far north",
-    "icon_url": "https://fairbanksmuseum.org/wp-content/uploads/2023/03/partly_sunny.png"
-  },
-  {
-    "heading": "Tonight",
-    "text": "Partly cloudy south. Clouds, a few snow showers north.",
+    "heading": "Tuesday Night",
+    "text": "Scattered late-night snow showers north.",
     "temperature": "Mainly mid 20s to lower 30s",
-    "icon_url": "https://fairbanksmuseum.org/wp-content/uploads/2023/03/partly_cloudy_snow_showers_night.png"
+    "icon_url": "https://fairbanksmuseum.org/wp-content/uploads/2023/03/showers_night.png"
   },
   {
     "heading": "Wednesday",
-    "text": "Chance of early snow shower north.",
+    "text": "Scattered morning snow showers north.",
     "temperature": "Upper 30s to lower 40s, some mid 40s far south",
     "icon_url": "https://fairbanksmuseum.org/wp-content/uploads/2023/03/snow_showers_cloudy.png"
   },
@@ -22,5 +16,11 @@
     "text": "Sun filtering through high clouds.",
     "temperature": "Upper 30s to mid 40s",
     "icon_url": "https://fairbanksmuseum.org/wp-content/uploads/2023/03/partly_sunny.png"
+  },
+  {
+    "heading": "Friday",
+    "text": "Mostly cloudy.",
+    "temperature": "Upper 30s to lower 40s, with some mid 40s southeast",
+    "icon_url": "https://fairbanksmuseum.org/wp-content/uploads/2023/03/mostly_cloudy.png"
   }
 ]
