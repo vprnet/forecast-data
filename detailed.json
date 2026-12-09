@@ -1,14 +1,14 @@
 [
   {
-    "heading": "This Afternoon",
-    "text": "Partly cloudy south; mostly cloudy north. Chance of a sprinkle or flurry from the northern Greens eastward. Highs in the upper 30s to lower 40s, some mid 40s in southern valleys. West to northwest winds 5 to 10 mph."
-  },
-  {
-    "heading": "Tonight",
-    "text": "Clouds variable in the south, gradually decreasing north. Lows from the upper teens to mid 20s east of the Greens, mid 20s to lower 30s west. Winds becoming light, variable to south, except south 5 to 10 mph in the Champlain Valley."
+    "heading": "Wednesday Night",
+    "text": "Clouds variable in the south, gradually decreasing north. Patchy fog or freezing fog late, mainly in the Connecticut Valley. Lows in the low to mid 20s east of the Greens, mid 20s to lower 30s west. Winds becoming light, variable to south, except south 5 to 10 mph in the Champlain Valley."
   },
   {
     "heading": "Thursday",
     "text": "Sun filtering through high clouds. Highs in the low to mid 40s, some upper 30s northeast. South to southeast winds 5 to 10 mph, gusting to 15 mph in the Champlain Valley."
+  },
+  {
+    "heading": "Thursday Night",
+    "text": "Partly cloudy. Chance of late-night sprinkles or flurries along and west of the Greens. Lows in the mid to upper 20s east of the Greens, upper 20s to mid 30s west. Winds becoming light, variable to southeast."
   }
 ]
