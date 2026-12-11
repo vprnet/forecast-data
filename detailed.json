@@ -1,14 +1,14 @@
 [
   {
-    "heading": "Today",
-    "text": "Variable clouds, except mostly cloudy in far northern New York. Highs from the upper 30s to mid 40s. Winds becoming northwest around 5 mph."
-  },
-  {
     "heading": "Tonight",
-    "text": "Partly cloudy south; mostly cloudy north, with a chance of flurries. Lows from the mid 20s to lower 30s. West to northwest winds around 5 mph."
+    "text": "Chance for a few spotty snow showers mainly north of Route 2, otherwise mostly cloudy with occasional clearing. Lows in the mid to upper 20s. Light northwest wind."
   },
   {
     "heading": "Saturday",
-    "text": "Partly cloudy south; mostly to partly cloudy north, with a chance of flurries. Highs in the upper 30s to lower 40s in south, and mid to upper 30s north, with some lower 30s in the Adirondacks and near the Vermont/Qu\u00e9bec border. West to northwest winds 5 to 10 mph, gusting to 15 mph."
+    "text": "Any snow showers coming to an end. Mostly cloudy north, some sun developing south. Highs in the low to mid 30s north, in the upper 30s to low 40s south. Northwest wind at 5 to 10 mph."
+  },
+  {
+    "heading": "Saturday Night",
+    "text": "Mostly clear with a few passing clouds. Lows in the low 20s, with some teens in the northeast and in the cold spots."
   }
 ]
