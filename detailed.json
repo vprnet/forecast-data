@@ -1,14 +1,14 @@
 [
   {
-    "heading": "This Afternoon",
-    "text": "Mostly cloudy north, some sun developing south. Highs in the low to mid 30s north, in the upper 30s to low 40s south. Northwest wind at 5 to 10 mph."
-  },
-  {
     "heading": "Tonight",
-    "text": "Mostly clear with a few passing clouds. Lows in the low 20s, with some teens in the northeast, and in the cold spots. Light and variable wind."
+    "text": "Periods of clearing. Lows in the 20s, with some teens in the northeast, and in the cold spots. Light and variable wind."
   },
   {
     "heading": "Sunday",
-    "text": "A mix of sun and clouds. Mild. Highs in the mid to upper 40s, near 50 for the warmer locations in the Champlain Valley. South wind at 5 to 10 mph."
+    "text": "A mix of sun and clouds. Mild. Highs in the mid to upper 40s, near 50 for warmer locations in the Champlain and southern valleys. South wind at 5 to 10 mph, 15 mph along Lake Champlain."
+  },
+  {
+    "heading": "Sunday Night",
+    "text": "Mild. Rain showers spreading east overnight. Lows in the low to mid 30s, near 40 in the Champlain Valley. South wind near 5 mph, 15 mph along Lake Champlain."
   }
 ]
