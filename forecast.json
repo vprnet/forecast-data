@@ -1,11 +1,5 @@
 [
   {
-    "heading": "Wednesday",
-    "text": "Rain becoming wintry showers",
-    "temperature": "30s",
-    "icon_url": "https://fairbanksmuseum.org/wp-content/uploads/2023/03/light_winter_mix.png"
-  },
-  {
     "heading": "Tonight",
     "text": "Chance of scattered showers west.",
     "temperature": "30s to 40s.",
@@ -19,8 +13,14 @@
   },
   {
     "heading": "Tuesday",
-    "text": "Rain showers. Warm and gusty.",
+    "text": "Showers petering out. Lingering mountain showers. Record warmth.",
     "temperature": "60s",
-    "icon_url": "https://fairbanksmuseum.org/wp-content/uploads/2023/03/moderate_rain.png"
+    "icon_url": "https://fairbanksmuseum.org/wp-content/uploads/2023/03/light_rain.png"
+  },
+  {
+    "heading": "Wednesday",
+    "text": "Rain becoming wintry showers",
+    "temperature": "30s",
+    "icon_url": "https://fairbanksmuseum.org/wp-content/uploads/2023/03/light_winter_mix.png"
   }
 ]
