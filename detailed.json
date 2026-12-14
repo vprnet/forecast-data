@@ -1,18 +1,14 @@
 [
   {
-    "heading": "Today",
-    "text": "Becoming mostly cloudy. Rain though the St Lawrence with breaks of sun east. Warm. Highs from the mid to upper 50s, near 60 in the warmer valleys south. South to southeast wind at 5 to 10 mph, gusting near 20 in the Champlain."
-  },
-  {
-    "heading": "Tonight",
-    "text": "Widespread rain spreading north around dusk. Decreasing after midnight. Warm, lows in the 50s and some upper 40s.Southeast wind 10 to 15 mph, gusting to 25 mph, 35 mph gusts possible over the higher hills and the Greens."
-  },
-  {
-    "heading": "",
-    "text": "Widespread rain spreading north around dusk. Decreasing after midnight. Warm, lows in the 50s and some upper 40s."
+    "heading": "Monday Night",
+    "text": "Mostly cloudy. Rain likely through midnight, then diminishing from west to east. Early lows in the upper 40s to lower 50s, then temperatures rising overnight. South winds gusting to 25 mph, except to 35 mph in the Champlain Valley, and to 50 mph along the northern slopes of the Adirondacks and northern Greens."
   },
   {
     "heading": "Tuesday",
-    "text": "Rain petering out with spotty mountain showers through the afternoon. Warm. Highs near 60 north, in the low to mid 60s south. Southwest wind at 10 to 15 mph, gusting to 35 mph early, then dropping down to 20 mph in the afternoon."
+    "text": "Mostly cloudy. A rising chance of afternoon showers, mainly south. Highs in the low to mid 60s in the south, and upper 50s to lower 60s north, except temperatures falling in the 40s in far northern New York. South to southwest winds gusting to 25 mph, except to 45 mph along northern slopes."
+  },
+  {
+    "heading": "Tuesday Night",
+    "text": "Mostly cloudy. Showers likely south, a rising chance north; rain could mix with snow late in the Adirondacks and St. Lawrence Valley. Lows from the mid 30s to lower 40s, some lower 30s far north. Winds becoming west to northwest 5 to 10 mph."
   }
 ]
