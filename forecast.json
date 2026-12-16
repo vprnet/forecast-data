@@ -1,13 +1,7 @@
 [
   {
-    "heading": "This Afternoon",
-    "text": "Snow over high terrain; a rain/snow mix changing to snow in the valleys.",
-    "temperature": "Valleys falling into the lower 30s",
-    "icon_url": "https://fairbanksmuseum.org/wp-content/uploads/2023/03/light_winter_mix.png"
-  },
-  {
     "heading": "Wednesday Night",
-    "text": "Evening snow, heavy northeast, then clearing.",
+    "text": "Evening snow, heavy at times east, then tapering off.",
     "temperature": "Mid teens to mid 20s",
     "icon_url": "https://fairbanksmuseum.org/wp-content/uploads/2023/03/snow_moderate_night.png"
   },
@@ -19,8 +13,14 @@
   },
   {
     "heading": "Friday",
-    "text": "Periods of clouds. A few rain or snow showers in NY late.",
+    "text": "Periods of clouds. Chance of late-day rain or snow showers in NY.",
     "temperature": "30s to near 40",
     "icon_url": "https://fairbanksmuseum.org/wp-content/uploads/2023/03/partly_sunny.png"
+  },
+  {
+    "heading": "Saturday",
+    "text": "Mostly to partly cloudy. Chance or a snow shower north, mainly in the mountains.",
+    "temperature": "30s",
+    "icon_url": "https://fairbanksmuseum.org/wp-content/uploads/2023/03/snow_showers_cloudy.png"
   }
 ]
