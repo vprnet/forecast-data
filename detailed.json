@@ -1,14 +1,18 @@
 [
   {
-    "heading": "Today",
-    "text": "Some morning clouds in the northern Green Mountains into Quebec, then mostly sunny. Blustery and cold. Highs from the upper 20s to upper 30s north to south.  Winds northwest 10 to 15 mph, gusting 20 to 35 mph east of the Green Mountains through midday, decreasing in the afternoon."
-  },
-  {
     "heading": "Tonight",
-    "text": "Fair early, mixing with periods of clouds.  Lows in the teens to low 20s, except mid to upper 20s in the Champlain and St. Lawrence valleys.  Winds diminishing to light and variable."
+    "text": "Fair early, mixing with periods of clouds. Lows in the teens to low 20s, except mid to upper 20s in the Champlain and St. Lawrence valleys. Winds diminishing to light and variable."
   },
   {
     "heading": "Friday",
-    "text": "Clouds mixed with periods of sun.  A chance of a few snow or rain showers in NY late.  Highs in the 30s to near 40.  Winds light, becoming south near 10 mph from the Green Mountains west."
+    "text": "Clouds mixed with periods of sun. A chance of a few snow or rain showers in NY late. Highs in the 30s to near 40. Winds light, becoming south near 10 mph from the Green Mountains west."
+  },
+  {
+    "heading": "Friday Night",
+    "text": "Periods of clouds, with a chance of snow showers through the Adirondacks, and from Rt. 2 north. Lows in the 20s, a few upper teens north. Winds southwest, shifting to the west near 10 mph, diminishing to light toward morning."
+  },
+  {
+    "heading": "Saturday",
+    "text": "Clouds and a few snow showers in the northern mountains, giving way to a mix of clouds and sun. Slightly cooler. Highs in the upper 20s to mid 30s north to south. Winds light and variable."
   }
 ]
