@@ -1,15 +1,15 @@
 [
   {
-    "heading": "Wednesday Night",
-    "text": "Evening snow, heavy at times east, then tapering off.",
-    "temperature": "Mid teens to mid 20s",
-    "icon_url": "https://fairbanksmuseum.org/wp-content/uploads/2023/03/snow_moderate_night.png"
+    "heading": "Today",
+    "text": "Some early clouds north, then mostly sunny.",
+    "temperature": "Upper 20s and 30s",
+    "icon_url": "https://fairbanksmuseum.org/wp-content/uploads/2023/08/Mostly_sunny.png"
   },
   {
-    "heading": "Thursday",
-    "text": "Mostly sunny.",
-    "temperature": "Upper 20s to upper 30s north to south",
-    "icon_url": "https://fairbanksmuseum.org/wp-content/uploads/2023/08/Mostly_sunny.png"
+    "heading": "Thursday Night",
+    "text": "Fair early, mixing with clouds.",
+    "temperature": "Teens and 20s",
+    "icon_url": "https://fairbanksmuseum.org/wp-content/uploads/2023/03/partly_cloudy_night.png"
   },
   {
     "heading": "Friday",
@@ -20,7 +20,7 @@
   {
     "heading": "Saturday",
     "text": "Mostly to partly cloudy. Chance or a snow shower north, mainly in the mountains.",
-    "temperature": "30s",
+    "temperature": "Upper 20s and 30s",
     "icon_url": "https://fairbanksmuseum.org/wp-content/uploads/2023/03/snow_showers_cloudy.png"
   }
 ]
