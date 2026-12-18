@@ -1,14 +1,14 @@
 [
   {
-    "heading": "This Afternoon",
-    "text": "Periods of clouds mixing with some sun. Chance of a few rain/snow showers over the Adirondacks, and Greens. Highs in the 30s to near 40. Light wind, becoming south near 10 mph west of the Greens."
-  },
-  {
     "heading": "Tonight",
     "text": "Periods of clouds, with a chance of spotty snow showers mainly north of Route 2. Lows in the 20s, a few teens north. Southwest wind turning west, at 5 to 10 mph."
   },
   {
     "heading": "Saturday",
-    "text": "A mix of clouds and sun. Highs in the upper 20s north to mid-30s south. Northwest wind becoming light."
+    "text": "A mix of clouds and sun. Highs in the upper 20s north to mid 30s south. Northwest wind becoming light."
+  },
+  {
+    "heading": "Saturday Night",
+    "text": "Mostly cloudy north, partly cloudy south with increasing clouds overnight. Lows in the teens, a few cold spots north in the single digits. Light and variable wind."
   }
 ]
