@@ -1,15 +1,15 @@
 [
   {
-    "heading": "Tonight",
-    "text": "Increasing clouds. Chilly.",
-    "temperature": "Teens",
-    "icon_url": "https://fairbanksmuseum.org/wp-content/uploads/2023/03/cloudy_night.png"
-  },
-  {
-    "heading": "Sunday",
+    "heading": "Today",
     "text": "Mostly to partly cloudy. Chance of a snow shower north in the afternoon.",
     "temperature": "Upper 20s and 30s",
     "icon_url": "https://fairbanksmuseum.org/wp-content/uploads/2023/03/snow_showers_cloudy.png"
+  },
+  {
+    "heading": "Tonight",
+    "text": "Snow showers becoming numerous.",
+    "temperature": "20s",
+    "icon_url": "https://fairbanksmuseum.org/wp-content/uploads/2023/03/snow_moderate_night.png"
   },
   {
     "heading": "Monday",
