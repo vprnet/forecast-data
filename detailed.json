@@ -1,14 +1,14 @@
 [
   {
-    "heading": "This Afternoon",
-    "text": "Increasing clouds with a chance of snow showers arriving from the west late in the day. Highs from the upper 20s to low 30s in the north, rising into the mid to upper 30s south. Light wind turning south in the afternoon."
-  },
-  {
     "heading": "Tonight",
     "text": "Mostly cloudy with snow showers, becoming numerous overnight. Lows in the low to mid 20s east of the Greens, upper 20s west. Southwest wind at 5 to 10 mph."
   },
   {
     "heading": "Monday",
     "text": "Snow showers, becoming more scattered in the afternoon in the south, continuing in the north. Highs in the mid-30s north rising into the low to mid-40s south. West wind near 10 mph, gusting to 20 mph, stronger gusts possible over higher terrain."
+  },
+  {
+    "heading": "Monday Night",
+    "text": "Mostly cloudy in the northeast, mostly clear elsewhere. Any lingering snow showers coming to an end. Lows from the upper teens to mid 20s. Northwest wind 5 to 10 mph diminishing overnight."
   }
 ]
