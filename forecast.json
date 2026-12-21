@@ -1,26 +1,26 @@
 [
   {
-    "heading": "Today",
-    "text": "Light snow, a few inches, tapering off southwest to northeast this afternoon.",
-    "temperature": "30s",
-    "icon_url": "https://fairbanksmuseum.org/wp-content/uploads/2023/03/light_snow.png"
-  },
-  {
     "heading": "Monday Night",
     "text": "A few evening snow showers, then partial clearing.",
     "temperature": "Upper teens and 20s",
-    "icon_url": "https://fairbanksmuseum.org/wp-content/uploads/2023/03/partly_cloudy_snow_showers_night.png"
+    "icon_url": "https://fairbanksmuseum.org/wp-content/uploads/2023/03/snow_showers_cloudy_night.png"
   },
   {
     "heading": "Tuesday",
-    "text": "Partly sunny.\u00a0 Seasonably cold.",
-    "temperature": "Mid 20s to mid 30s",
+    "text": "Partly to mostly sunny.",
+    "temperature": "Mainly upper 20s to mid 30s",
     "icon_url": "https://fairbanksmuseum.org/wp-content/uploads/2023/03/partly_sunny.png"
   },
   {
     "heading": "Wednesday",
-    "text": "Mostly cloudy, becoming breezy, milder.\u00a0 A chance of rain in NY late.",
-    "temperature": "Low 40s northeast to low 50s southwest",
-    "icon_url": "https://fairbanksmuseum.org/wp-content/uploads/2023/03/mostly_cloudy.png"
+    "text": "Partly to mostly cloudy. Chance of late-day showers far north.",
+    "temperature": "Lower 40s northeast to lower 50s southwest",
+    "icon_url": "https://fairbanksmuseum.org/wp-content/uploads/2023/03/partly_sunny.png"
+  },
+  {
+    "heading": "Thursday",
+    "text": "Rain and wind.",
+    "temperature": "Mid 50s to lower 60s",
+    "icon_url": "https://fairbanksmuseum.org/wp-content/uploads/2023/03/moderate_rain.png"
   }
 ]
