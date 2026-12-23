@@ -1,14 +1,14 @@
 [
   {
-    "heading": "This Afternoon",
-    "text": "Mostly cloudy, except partly to mostly cloudy far north. Highs from the upper 30s to mid 40s east and north of Interstate 89, mid 40s to lower 50s southwest. South to southeast winds 5 to 15 mph, gusting to 30 mph in the Champlain Valley."
-  },
-  {
-    "heading": "Tonight",
-    "text": "Windy, with periods of rain arriving in the evening, becoming more steady by midnight west of the Greens, and doing so late to the east. Temperatures in the 40s, steady or rising, except mid 30s and then rising into the 40s northeast. Southeast winds 10 to 20 mph, gusting to 35 east of the Greens, to 45 mph from the Green Mountains westward, and to 65 mph in the Adirondacks and northern Greens."
+    "heading": "Wednesday Night",
+    "text": "Becoming windy, with rain spreading slowly from west to east. Temperatures in the 40s, steady or rising, except mid 30s and then rising into the 40s northeast. Southeast winds 10 to 20 mph, gusting to 35 east of the Greens, to 45 mph from the Green Mountains westward, and to 65 mph in the Adirondacks and northern Greens."
   },
   {
     "heading": "Thursday",
     "text": "Rain, heavy at times. Highs from the mid 50s to lower 60s. South to southeast winds 15 to 25 mph, gusting to 45 mph, and gusting to 65 mph in the Adirondacks and northern Greens."
+  },
+  {
+    "heading": "Thursday Night",
+    "text": "Rain, heavy at times, then tapering to showers and mixing with or changing to snow, mainly after midnight, with a trace to an inch. Lows from the mid 20s west to the mid 30s east. South winds decreasing to less than 15 mph during the evening, becoming northwest late."
   }
 ]
