@@ -1,26 +1,26 @@
 [
   {
-    "heading": "Today",
-    "text": "A little early sun, then clouds. Becoming breezy west.",
-    "temperature": "Low 40s east to low 50s west",
+    "heading": "This Afternoon",
+    "text": "Mostly cloudy.",
+    "temperature": "Lower 40s to lower 50s, northeast to southwest",
     "icon_url": "https://fairbanksmuseum.org/wp-content/uploads/2023/03/mostly_cloudy.png"
   },
   {
-    "heading": "Wednesday Night",
+    "heading": "Tonight",
     "text": "Becoming windy. Showers spreading east. Mild.",
     "temperature": "40 east, 40s west, rising",
     "icon_url": "https://fairbanksmuseum.org/wp-content/uploads/2023/04/showers_night.png"
   },
   {
     "heading": "Thursday",
-    "text": "Heavy rains, strong winds, very mild.",
-    "temperature": "50s to low 60s",
+    "text": "Heavy rain, strong winds, very mild.",
+    "temperature": "Mid 50s to lower 60s",
     "icon_url": "https://fairbanksmuseum.org/wp-content/uploads/2023/03/heavy_rain.png"
   },
   {
     "heading": "Christmas",
-    "text": "Early mix east. Snow, tapering off west.",
-    "temperature": "30s to low 40s, falling",
+    "text": "Early rain/snow mix east; otherwise snow, tapering off from west to east.",
+    "temperature": "Near steady in the 30s",
     "icon_url": "https://fairbanksmuseum.org/wp-content/uploads/2023/03/light_winter_mix.png"
   }
 ]
