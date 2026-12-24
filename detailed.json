@@ -1,14 +1,14 @@
 [
   {
-    "heading": "This Afternoon",
-    "text": "Rain, heavy at times. Highs from the mid 50s to lower 60s. South to southeast winds 15 to 25 mph, gusting to 50 mph, and gusting to 70 mph in the warning areas."
-  },
-  {
-    "heading": "Tonight",
-    "text": "Rain, heavy at times, then tapering to showers and changing to snow, mainly after midnight, with a trace to an inch, except up to 3 inches in the Adirondacks. Lows from the mid 20s west to the lower 30s east. South winds decreasing to less than 15 mph, becoming northwest late tonight."
+    "heading": "Thursday Night",
+    "text": "Rain early, and sometimes heavy, changing to snow late, with a trace to an inch, except up to 3 inches in the Adirondacks. Lows from the mid 20s west to the lower 30s east. South winds decreasing to less than 15 mph, becoming northwest late tonight."
   },
   {
     "heading": "Friday, Christmas Day",
     "text": "Morning snow, with lingering snow showers after noon, mainly north, and in the southern Greens; storm totals a trace to 2 inches in the valleys, 2 to 4 inches on the hills, up to 6 inches in the Adirondacks. Highs in the low to mid 30s, except mid to upper 30s southeast. West to southwest winds 10 to 15 mph and gusting to 30 mph, except gusting to 40 mph in the St. Lawrence Valley."
+  },
+  {
+    "heading": "Friday Night",
+    "text": "Mostly to partly cloudy. Chance of snow showers before midnight, mainly in the Adirondacks and northern Greens. Lows from the mid 20s to around 30, some lower 20s northeast. Southwest winds 10 to 15 mph, gusting to 30 mph."
   }
 ]
