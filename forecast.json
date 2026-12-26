@@ -1,11 +1,5 @@
 [
   {
-    "heading": "Today, Christmas",
-    "text": "Snow showers tapering off, some breaks of sun.",
-    "temperature": "30s to low 40s",
-    "icon_url": "https://fairbanksmuseum.org/wp-content/uploads/2023/03/snow_showers_sun.png"
-  },
-  {
     "heading": "Friday Night",
     "text": "Snow showers in the Adirondacks, clouds north of Rt. 2, partly cloudy south.",
     "temperature": "20s",
@@ -22,5 +16,11 @@
     "text": "Any early sun giving way to clouds.",
     "temperature": "Upper 30s to lower 40s",
     "icon_url": "https://fairbanksmuseum.org/wp-content/uploads/2023/03/mostly_cloudy.png"
+  },
+  {
+    "heading": "Monday",
+    "text": "Rain showers",
+    "temperature": "30s to low 40s",
+    "icon_url": "https://fairbanksmuseum.org/wp-content/uploads/2023/03/showers.png"
   }
 ]
