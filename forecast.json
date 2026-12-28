@@ -3,24 +3,24 @@
     "heading": "Sunday night",
     "text": "Mostly cloudy. Isolated snow over New York.",
     "temperature": "Low to mid 30s, some 20s.",
-    "icon_url": "https://fairbanksmuseum.org/wp-content/uploads/2023/03/snow_light_night.png"
+    "icon_url": "https://fairbanksmuseum.org/wp-content/uploads/2023/03/snow_showers_cloudy_night.png"
   },
   {
     "heading": "Monday",
-    "text": "Starting around noon, snow west & rain east, a wintry mix over Vermont.",
-    "temperature": "30s to low 40s",
+    "text": "Before noon, snow west & rain east, a wet wintry mix over Vermont.",
+    "temperature": "30s to low 40s. G 30",
     "icon_url": "https://fairbanksmuseum.org/wp-content/uploads/2023/03/heavy_winter_mix.png"
   },
   {
     "heading": "Monday Night",
     "text": "Rain. Snow west and in the summits.",
-    "temperature": "Low to mid 30s",
+    "temperature": "Low to mid 30sG 30",
     "icon_url": "https://fairbanksmuseum.org/wp-content/uploads/2023/03/heavy_winter_mix_night.png"
   },
   {
     "heading": "Tuesday",
     "text": "Snow showers, decreasing by the afternoon.",
-    "temperature": "Low to mid 30s, near 40s southeast",
+    "temperature": "Low to mid 30s, 20s north & west",
     "icon_url": "https://fairbanksmuseum.org/wp-content/uploads/2023/03/light_snow.png"
   }
 ]
