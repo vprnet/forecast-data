@@ -1,12 +1,12 @@
 [
   {
-    "heading": "Today",
-    "text": "Snow, mixed with a little rain in the valleys, tapering off.",
-    "temperature": "30s",
+    "heading": "This Afternoon",
+    "text": "Scattered snow showers north.",
+    "temperature": "Low to mid 30s, some upper 30s far south",
     "icon_url": "https://fairbanksmuseum.org/wp-content/uploads/2023/03/light_snow.png"
   },
   {
-    "heading": "Tuesday night",
+    "heading": "Tonight",
     "text": "Cloudy. Additional light snow late.",
     "temperature": "20s",
     "icon_url": "https://fairbanksmuseum.org/wp-content/uploads/2023/03/snow_light_night.png"
