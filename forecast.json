@@ -1,15 +1,15 @@
 [
   {
-    "heading": "Tuesday Night",
-    "text": "Chance of snow showers or freezing drizzle early; a rising chance of light snow late.",
-    "temperature": "20s",
-    "icon_url": "https://fairbanksmuseum.org/wp-content/uploads/2023/03/showers_night.png"
+    "heading": "Today",
+    "text": "Light snow in VT, a chance of snow showers elsewhere.",
+    "temperature": "20s to low 30s",
+    "icon_url": "https://fairbanksmuseum.org/wp-content/uploads/2023/03/light_snow.png"
   },
   {
-    "heading": "Wednesday",
-    "text": "Snow likely, tapering off from west to east.",
-    "temperature": "Mid 20s to around 30",
-    "icon_url": "https://fairbanksmuseum.org/wp-content/uploads/2023/03/snow_showers_sun.png"
+    "heading": "Wednesday Night",
+    "text": "Gradual clearing.",
+    "temperature": "Teens north, 10 in the cold spots, near 20 south",
+    "icon_url": "https://fairbanksmuseum.org/wp-content/uploads/2023/03/partly_cloudy_night.png"
   },
   {
     "heading": "Thursday",
