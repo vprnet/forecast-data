@@ -1,14 +1,18 @@
 [
   {
-    "heading": "Today",
-    "text": "Periods of light snow through central and northern VT, 1 to 3 inches. Any snow in NY ending, some afternoon clearing. Clouds, with a chance of snow showers in southern VT and NH.  Highs in the 20s north to low 30s south.  Winds light, becoming northwest near 10 mph, some gusts to 25 mph in the afternoon."
-  },
-  {
     "heading": "Tonight",
-    "text": "Gradual clearing this evening, then some high clouds, mostly after midnight.  Colder.  Lows in the teens north, some single numbers in the cold spots, and closer to 20 south.  Winds northwest near 10 mph, diminishing to less than 10 mph from the north."
+    "text": "Gradual clearing this evening, then some high clouds, mostly after midnight. Colder. Lows in the teens north, some single numbers in the cold spots, and closer to 20 south. Winds northwest near 10 mph, diminishing to less than 10 mph from the north."
   },
   {
     "heading": "Thursday",
-    "text": "Filtered sun through some mid and high-level clouds.  Highs in the 20s north, upper 20s to low 30s south.  Winds light, mainly northwest up to 10 mph east of the Green Mountains."
+    "text": "Filtered sun through some mid and high-level clouds. Highs in the 20s north, upper 20s to low 30s south. Winds light, mainly northwest up to 10 mph east of the Green Mountains."
+  },
+  {
+    "heading": "Thursday Night",
+    "text": " Evening clouds thinning for mostly clear skies, then some clouds arriving west after midnight. Lows in the teens north, some single numbers in the cold spots, and closer to 20 south. Winds light and variable."
+  },
+  {
+    "heading": "New Year\u2019s Eve",
+    "text": " Evening clouds thinning for mostly clear skies, then some clouds arriving west after midnight. Lows in the teens north, some single numbers in the cold spots, and closer to 20 south. Winds light and variable."
   }
 ]
