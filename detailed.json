@@ -1,14 +1,14 @@
 [
   {
-    "heading": "Tonight",
-    "text": "Becoming mostly cloudy. Chance of a few snow flurries, mainly over the higher hills. Lows in the tens to teens, 20s in the south. Light and variable wind."
-  },
-  {
-    "heading": "Saturday",
+    "heading": "Today",
     "text": "Mostly cloudy in the morning, with increasing sun, then additional clouds late in the day. Highs from near 20 north rising into the 30s as you head south. Light north wind."
   },
   {
-    "heading": "Saturday Night",
+    "heading": "Tonight",
     "text": "Mostly cloudy with some occasional clearing. Lows mainly in the teens, a few low digits in the cold spots in the north."
+  },
+  {
+    "heading": "Sunday",
+    "text": "Sun mixing with clouds in the morning, mostly sunny skies in the afternoon. Highs through the 20s, a few 30s in the warmest valleys south."
   }
 ]
